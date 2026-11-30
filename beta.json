@@ -1,18 +1,18 @@
 {
-    "product":  "CueTools",
-    "displayName":  "CUE+ for Revit",
-    "channel":  "beta",
-    "version":  "0.9.0-beta.50",
-    "revitVersion":  "2022",
-    "revitVersions":  [
-                          "2022",
-                          "2023",
-                          "2024",
-                          "2025"
-                      ],
-    "fileName":  "CueTools-Setup-0.9.0-beta.50.exe",
-    "downloadUrl":  "https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.50/CueTools-Setup-0.9.0-beta.50.exe",
-    "sha256":  "905cd7dd81908bbe64bf4568ac5b976a59acae844ee215dac4ddfd23ecdd2890",
-    "publishedAtUtc":  "2026-11-17T18:31:20.5090801Z",
-    "releaseNotes":  "Wall Types Preview is active directly from selected/imported profiles. Current and new colours, current/profile wall values, editable proposals and Parameter Presets-style status colours appear in the same window, followed by Apply checked or Discard. Wall identity values identify matches only and are not copied. Includes Arch 0.1.0.30 in one combined installer; unrelated binaries retained from beta.49. Native Revit apply/cancel/Undo acceptance pending. Save and close all Revit sessions before installing."
+  "product": "CueTools",
+  "displayName": "CUE+ for Revit",
+  "channel": "beta",
+  "version": "0.9.0-beta.52",
+  "revitVersion": "2022",
+  "revitVersions": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "fileName": "CueTools-Setup-0.9.0-beta.52.exe",
+  "downloadUrl": "https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.52/CueTools-Setup-0.9.0-beta.52.exe",
+  "sha256": "b6e76ccfaaba8f7eb3d6e47d98e65242962f21a5d11241049913d951bd2ba59d",
+  "publishedAtUtc": "2026-11-30T16:30:23.5020338Z",
+  "releaseNotes": "Rev. 05 Appendix O audit, 47 shared-parameter migration references, a values-not-transferred report, and the Site Status dashboard with unopened-view scanning. Includes Wall Types 0.1.0.31 with multi-view filter replacement and profile deletion. Save and close all Revit sessions before installing."
 }

@@ -1,18 +1,18 @@
 {
-    "product":  "CueTools",
-    "displayName":  "CUE+ for Revit",
-    "channel":  "beta",
-    "version":  "0.9.0-beta.53",
-    "revitVersion":  "2022",
-    "revitVersions":  [
-                          "2022",
-                          "2023",
-                          "2024",
-                          "2025"
-                      ],
-    "fileName":  "CueTools-Setup-0.9.0-beta.53.exe",
-    "downloadUrl":  "https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.53/CueTools-Setup-0.9.0-beta.53.exe",
-    "sha256":  "baaa16ad093314c751c89837c51960e3e209a8c8069ff815a0a58cd2499bfdfb",
-    "publishedAtUtc":  "2026-12-06T08:35:59.2609229Z",
-    "releaseNotes":  "QIC Assessment for Rev. 05 bindings and missing values, editable project defaults, bulk value suggestions, and clearer rename, carry-over, and category removal reports. Includes N1 glazed-door suggestions. Save and close Revit before installing."
+  "product": "CueTools",
+  "displayName": "CUE+ for Revit",
+  "channel": "beta",
+  "version": "0.9.0-beta.55",
+  "revitVersion": "2022",
+  "revitVersions": [
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "fileName": "CueTools-Setup-0.9.0-beta.55.exe",
+  "downloadUrl": "https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.55/CueTools-Setup-0.9.0-beta.55.exe",
+  "sha256": "ddbd4e53887856f7eeefb7b20d3b345e760525fea6cb3b621a611e6d01c0c6af",
+  "publishedAtUtc": "2026-12-19T07:54:50.0640410Z",
+  "releaseNotes": "Geometry Quantities now measures walls and roofs, shows net area as a labeled fallback for missing gross area, and supports category batches and uniform-thickness panel estimates. Review the preview before applying. Save and close Revit before installation."
 }

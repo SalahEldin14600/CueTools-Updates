@@ -2,13 +2,13 @@
 
 Public installers and update feeds for CUE+ for Revit. Application source is maintained in the private N1-Tools repository.
 
-## Current full CUE+ installer: 0.9.0-beta.53
+## Current full CUE+ installer: 0.9.0-beta.55
 
 Supports Autodesk Revit **2022, 2023, 2024 and 2025** on 64-bit Windows.
 
-**[Download the full CUE+ beta.53 installer](https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.53/CueTools-Setup-0.9.0-beta.53.exe)**
+**[Download the full CUE+ beta.55 installer](https://github.com/SalahEldin14600/CueTools-Updates/releases/download/v0.9.0-beta.55/CueTools-Setup-0.9.0-beta.55.exe)**
 
-[Release notes and assets](https://github.com/SalahEldin14600/CueTools-Updates/releases/tag/v0.9.0-beta.53)
+[Release notes and assets](https://github.com/SalahEldin14600/CueTools-Updates/releases/tag/v0.9.0-beta.55)
 
 The combined installer includes the CUE+ tools, Family Renamer and the bundled Arch package. Close every Revit session before running setup. Administrator rights and a GitHub login are not required. Select the Revit versions you want to update.
 
@@ -30,10 +30,10 @@ CUE+ also checks the configured feed automatically. It never forces Revit to clo
 
 ## Installer verification
 
-SHA-256 for `CueTools-Setup-0.9.0-beta.53.exe`:
+SHA-256 for `CueTools-Setup-0.9.0-beta.55.exe`:
 
 ```text
-baaa16ad093314c751c89837c51960e3e209a8c8069ff815a0a58cd2499bfdfb
+ddbd4e53887856f7eeefb7b20d3b345e760525fea6cb3b621a611e6d01c0c6af
 ```
 
 CUE+ verifies the installer checksum before scheduling installation. Release builds passed for all four supported Revit versions. The package and its runtime files were checked after extraction.
